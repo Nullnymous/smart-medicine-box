@@ -1,0 +1,21 @@
+# Build outputs & compiled binaries
+build/
+*.bin
+*.elf
+*.hex
+*.eep
+*.lss
+*.map
+*.sym
+*.o
+*.d
+
+# Arduino IDE & PlatformIO
+.pio/
+.vscode/
+*.tmp
+*.bak
+
+# OS metadata
+.DS_Store
+Thumbs.db
