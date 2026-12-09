@@ -55,7 +55,7 @@ This project develops a **closed-loop, hardware-enforced medication reminder sys
 | Resistors | 4 | — | Current limiting for LEDs, 7-Segment, and DHT11 pull-up |
 
 ## Running the Firmware
-1. Open `scr/Smart_Medication_Box.ino` in **Arduino IDE**.
+1. Open `src/Smart_Medication_Box.ino` in **Arduino IDE**.
 2. Install required libraries via Library Manager:
    - **Keypad** (by Mark Stanley, Alexander Brevig)
    - **DHT sensor library** (by Adafruit)
