@@ -55,7 +55,7 @@ This project develops a **closed-loop, hardware-enforced medication reminder sys
 | Resistors | 4 | — | Current limiting for LEDs, 7-Segment, and DHT11 pull-up |
 
 ## Running the Firmware
-1. Open `src/Smart_Medication_Box.ino` in **Arduino IDE**.
+1. Open [`src/Smart_Medication_Box.ino`](src/Smart_Medication_Box.ino) in **Arduino IDE**.
 2. Install required libraries via Library Manager:
    - **Keypad** (by Mark Stanley, Alexander Brevig)
    - **DHT sensor library** (by Adafruit)
@@ -69,6 +69,5 @@ This project develops a **closed-loop, hardware-enforced medication reminder sys
 - **Caregiver Connectivity:** Adding Wi-Fi connectivity for remote adherence monitoring by caregivers.
 
 ## Contributors
-
 - **Nuttapong Wongwattanadech** — Designed the 8-state FSM flow & keypad interaction transitions; wrote the Arduino C++ firmware and hardware-interfacing logic
 - **John Wongprasittigul** — Original project concept, product direction, hardware prototyping, and documentation
